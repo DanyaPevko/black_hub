@@ -16,7 +16,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Unpack Android project
-        run: unzip -o BLACK_HUB_0.2.0_source_FIXED.zip -d .
+        run: unzip -o BLACK_HUB_SOURCE.zip -d .
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -38,7 +38,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Unpack Android project
-        run: unzip -o BLACK_HUB_0.2.0_source_FIXED.zip -d .
+        run: unzip -o BLACK_HUB_SOURCE.zip -d .
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
