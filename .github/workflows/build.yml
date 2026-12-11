@@ -13,8 +13,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Unpack Android project
-        run: |
-          unzip -o BLACK_HUB_0.1.0_source.zip -d .
+        run: unzip -o BLACK_HUB_0.1.0_source.zip -d .
 
       - name: Set up JDK 17
         uses: actions/setup-java@v4
@@ -26,9 +25,6 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: "8.9"
-
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
 
       - name: Build debug APK
         run: gradle --no-daemon assembleDebug
